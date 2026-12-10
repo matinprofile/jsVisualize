@@ -1,12 +1,23 @@
-<!DOCTYPE html>
-<html>
-	<head>
-		<script src="jsVisualize.js"></script>
-	</head>
-	<body>
-		<div id="mydiv" ></div>
-		<script>
-			_jsV("mydiv").showPercent(56);
-		</script>
-	</body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>jsVisualize 2.0</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1rem; }
+    .demo { max-width: 360px; }
+  </style>
+</head>
+<body>
+  <h1>jsVisualize 2.0</h1>
+  <p>Small, dependency-free visual components for the web.</p>
+  <section><h2>Percentage grid</h2><div id="grid" class="demo"></div></section>
+  <section><h2>Progress bar</h2><div id="bar" class="demo"></div></section>
+  <script type="module">
+    import { PercentageGrid, ProgressBar } from "./src/index.js";
+    new PercentageGrid("#grid", { value: 56, columns: 10, label: "Project completion" });
+    new ProgressBar("#bar", { value: 72, label: "Upload progress" });
+  </script>
+</body>
 </html>
