@@ -27,6 +27,12 @@ export class PercentageGrid {
 
     this.label = document.createElement("span");
     this.label.className = "jsv-sr-only";
+    Object.assign(this.label.style, {
+      position: "absolute", width: "1px", height: "1px",
+      padding: "0", margin: "-1px", overflow: "hidden",
+      clip: "rect(0, 0, 0, 0)", whiteSpace: "nowrap", border: "0"
+    });
+
     this.cells = document.createElement("div");
     this.cells.style.display = "contents";
     this.root.append(this.label, this.cells);
