@@ -1,0 +1,14 @@
+{
+  "name": "jsvisualize",
+  "version": "2.0.0",
+  "description": "Small, accessible, dependency-free visual components for the web.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test", "check": "node --check src/index.js && node --check src/percentage-grid.js && node --check src/progress-bar.js && node --test" },
+  "keywords": ["visualization", "progress", "percentage", "vanilla-javascript", "accessibility"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
